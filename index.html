@@ -1,14 +1,11 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-AO">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101713">
   <meta name="description" content="84 Aprendiz — um espaço simples para aprender, perguntar e evoluir.">
   <title>84 Aprendiz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,46 +14,32 @@
       <div class="brand"><div class="brand-mark">84</div><div><strong>84 Aprendiz</strong><small>Seu espaço de aprendizagem</small></div></div>
       <button class="new-chat" id="newChatBtn"><span>＋</span> Nova conversa</button>
       <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Pesquisar conversas"></label>
-      <div class="side-label">RECENTES</div>
-      <div class="conversation-list" id="conversationList"></div>
+      <div class="side-label">RECENTES</div><div class="conversation-list" id="conversationList"></div>
       <div class="sidebar-bottom">
         <button class="side-action" id="themeBtn"><span>◐</span> Alternar aparência</button>
         <button class="side-action" id="profileBtn"><span>♙</span> Perfil e conta</button>
         <div class="account-mini"><div class="avatar" id="avatarInitial">V</div><div><strong id="accountName">Visitante</strong><small id="accountStatus">Modo sem conta</small></div><button id="nameBtn" aria-label="Alterar nome">•••</button></div>
       </div>
     </aside>
-
     <main class="main-area">
-      <header class="topbar">
-        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button>
-        <div class="topbar-title">84 <span>Aprendiz</span></div>
-        <button class="account-button" id="topProfileBtn">Entrar / Criar conta</button>
-      </header>
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button><div class="topbar-title">84 <span>Aprendiz</span></div><button class="account-button" id="topProfileBtn">Entrar / Criar conta</button></header>
       <section class="chat-scroll" id="chatScroll">
-        <div class="welcome" id="welcomePanel">
-          <div class="welcome-symbol">84</div>
-          <p class="eyebrow">APRENDA AO SEU RITMO</p>
-          <h1 id="greeting">Olá, visitante!</h1>
-          <p class="welcome-copy">O que gostaria de aprender hoje?</p>
+        <div class="welcome" id="welcomePanel"><div class="welcome-symbol">84</div><p class="eyebrow">APRENDA AO SEU RITMO</p><h1 id="greeting">Olá, visitante!</h1><p class="welcome-copy">O que gostaria de aprender hoje?</p>
           <div class="suggestions">
             <button class="suggestion" data-prompt="Ensina-me um assunto do zero, passo a passo."><span>✳</span><strong>Aprender algo novo</strong><small>Explicações simples e organizadas</small></button>
             <button class="suggestion" data-prompt="Ajuda-me a resolver um exercício e explica cada etapa."><span>⌁</span><strong>Resolver exercícios</strong><small>Entenda o raciocínio por trás da resposta</small></button>
             <button class="suggestion" data-prompt="Faz um resumo claro deste assunto e destaca os pontos principais."><span>▤</span><strong>Resumir uma matéria</strong><small>Organize ideias e revise melhor</small></button>
             <button class="suggestion" data-prompt="Ajuda-me a criar um plano de estudo para esta semana."><span>◷</span><strong>Organizar os estudos</strong><small>Crie um plano de aprendizagem</small></button>
           </div>
-        </div>
-        <div class="messages" id="messages" aria-live="polite"></div>
+        </div><div class="messages" id="messages" aria-live="polite"></div>
       </section>
-      <footer class="composer-wrap">
-        <form class="composer" id="chatForm">
-          <textarea id="messageInput" rows="1" placeholder="Escreva a sua pergunta..." aria-label="Escreva a sua pergunta"></textarea>
-          <div class="composer-tools"><div class="tools-left"><button type="button" class="tool-btn" id="voiceBtn" title="Ditado por voz">🎙 <span>Falar</span></button><span class="composer-hint">O 84 Aprendiz pode cometer erros. Confirme informações importantes.</span></div><button class="send-btn" id="sendBtn" type="submit" aria-label="Enviar mensagem">↑</button></div>
-        </form>
-        <p class="footer-note">Feito para aprender, praticar e evoluir.</p>
-      </footer>
+      <footer class="composer-wrap"><form class="composer" id="chatForm"><textarea id="messageInput" rows="1" placeholder="Escreva a sua pergunta..." aria-label="Escreva a sua pergunta"></textarea>
+        <div class="composer-tools"><div class="tools-left"><button type="button" class="tool-btn" id="voiceBtn" title="Ditado por voz">🎙 <span>Falar</span></button><span class="composer-hint">O 84 Aprendiz pode cometer erros. Confirme informações importantes.</span></div><button class="send-btn" id="sendBtn" type="submit" aria-label="Enviar mensagem">↑</button></div>
+      </form><p class="footer-note">Feito para aprender, praticar e evoluir.</p></footer>
     </main>
   </div>
   <div class="toast" id="toast" role="status"></div>
+  <script>window.APP_CONFIG = { API_URL: "" };</script>
   <script src="app.js"></script>
 </body>
 </html>
